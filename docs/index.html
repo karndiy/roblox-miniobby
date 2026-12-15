@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>MiniObby — Bike Obby Challenge</title>
+<meta name="description" content="MiniObby is a free bike-themed Roblox obby (obstacle course) with 5 increasingly difficult missions — Starting Line, Pump Track, Balance Beam, Spinning Wheels, and Final Downhill. Checkpoints, leaderstats, and sound effects included.">
+<meta name="keywords" content="roblox obby, roblox bike obby, obstacle course game, roblox mini games, free roblox game, roblox parkour game, checkpoint obby, roblox obstacle course, mini obby, roblox platformer">
+<meta name="author" content="karndiy">
+<link rel="canonical" href="https://karndiy.github.io/roblox-miniobby/">
+
+<!-- Open Graph / Facebook / Discord / LINE -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MiniObby">
+<meta property="og:url" content="https://karndiy.github.io/roblox-miniobby/">
+<meta property="og:title" content="MiniObby — Bike Obby Challenge">
+<meta property="og:description" content="A free bike-themed Roblox obby with 5 increasingly difficult missions. Run, jump, and dodge spinning obstacles to reach the finish line.">
+<meta property="og:image" content="https://karndiy.github.io/roblox-miniobby/og-image.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="891">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MiniObby — Bike Obby Challenge">
+<meta name="twitter:description" content="A free bike-themed Roblox obby with 5 increasingly difficult missions. Run, jump, and dodge spinning obstacles to reach the finish line.">
+<meta name="twitter:image" content="https://karndiy.github.io/roblox-miniobby/og-image.png">
+
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5b5b5b;
+    --card: #f4f4f5;
+    --accent: #e0a800;
+    --accent-fg: #1a1a1a;
+    --border: #e2e2e4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --fg: #f2f2f2;
+      --muted: #a8a8ad;
+      --card: #1d1d20;
+      --border: #2c2c30;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .hero-img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    display: block;
+    margin-bottom: 28px;
+  }
+  h1 { font-size: clamp(28px, 5vw, 42px); margin: 0 0 8px; }
+  .tagline { color: var(--muted); font-size: 18px; margin: 0 0 28px; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+  .btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  .btn.primary { background: var(--accent); color: var(--accent-fg); }
+  .btn.secondary { background: var(--card); color: var(--fg); border: 1px solid var(--border); }
+  .btn.disabled { opacity: 0.55; pointer-events: none; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); font-size: 15px; }
+  th { color: var(--muted); font-weight: 600; }
+  h2 { font-size: 22px; margin-top: 44px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 13px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="hero-img" src="og-image.png" alt="MiniObby track overview, showing the start pad, checkpoints, and checkered finish line">
+
+  <h1>MiniObby 🚲</h1>
+  <p class="tagline">A free bike-themed Roblox obby with 5 increasingly difficult missions.</p>
+
+  <div class="actions">
+    <a class="btn primary disabled" href="#" aria-disabled="true">Play on Roblox (coming soon)</a>
+    <a class="btn secondary" href="https://github.com/karndiy/roblox-miniobby">View source on GitHub</a>
+  </div>
+
+  <h2>Missions</h2>
+  <table>
+    <tr><th>#</th><th>Mission</th><th>Challenge</th></tr>
+    <tr><td>1</td><td>Starting Line</td><td>Wide platforms, small gaps</td></tr>
+    <tr><td>2</td><td>Pump Track</td><td>Alternating height bumps, bigger gaps</td></tr>
+    <tr><td>3</td><td>Balance Beam</td><td>Long, narrow platforms</td></tr>
+    <tr><td>4</td><td>Spinning Wheels</td><td>Narrow platforms + rotating bar obstacles</td></tr>
+    <tr><td>5</td><td>Final Downhill</td><td>Everything combined, ending at the finish line</td></tr>
+  </table>
+
+  <footer>
+    Built with <a href="https://rojo.space/">Rojo</a>. Source on <a href="https://github.com/karndiy/roblox-miniobby">GitHub</a>.
+  </footer>
+</div>
+</body>
+</html>
