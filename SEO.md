@@ -46,6 +46,55 @@ Once published, update the "Play on Roblox" links in `README.md` and
 for the official in-game thumbnail/icon if you want the social preview to
 match what Roblox itself shows.
 
+### Longer "About" description
+
+Roblox's Basic Info page has both a short description (above) and more
+room on the experience's full store page — some creators also paste an
+extended version into the experience's Thumbnails/description area or a
+pinned in-game announcement:
+
+> **MiniObby — Bike Obby Challenge** 🚲
+>
+> How far can you get? MiniObby is a 5-stage obstacle course that gets
+> harder as you go: wide platforms to start, a bouncy pump track, a
+> narrow balance beam, spinning bars that'll knock you right off, and a
+> final gauntlet that combines all of it before the checkered finish
+> line.
+>
+> 🏆 Race up to 11 other players each round — everyone starts together,
+> and the first players to finish get a giant 10x statue of themselves
+> added to the permanent Hall of Fame. Come back next round and try to
+> beat your time.
+>
+> ✅ Free to play · Checkpoints save your progress · New Hall of Fame
+> statue every time you finish
+
+### Content Maturity Questionnaire (draft)
+
+Roblox requires this when publishing (Creator Dashboard → experience →
+**Basic Info** → **Content Maturity**, or a prompted questionnaire the
+first time you publish). I can't fill this out myself — it's tied to your
+account — but based on what's actually in the game, here's how I'd answer
+it honestly. Roblox has changed the exact wording/categories of this form
+before, so treat this as a starting draft to check against whatever the
+dashboard currently shows, not a guaranteed match:
+
+| Category | Answer | Why |
+|---|---|---|
+| Realistic violence / weapons | No | No combat, no weapons, no damage to other players |
+| Blood / gore | No | — |
+| Scary or horror themes | No | Bright, cartoonish bike-obby aesthetic |
+| Romance / sexual content | No | — |
+| Crude humor | No | — |
+| Alcohol, drugs, gambling-like mechanics | No | No purchasable loot boxes, no simulated gambling |
+| Social hangout / open text chat | Yes | Default Roblox text chat (TextChatService) between players in the same round |
+| Trading / user-generated content | No | No trading system, no player-built content |
+
+This should land MiniObby at the mildest content-maturity tier Roblox
+offers (suitable for all ages) — worth double-checking against the live
+form since it's the one piece here Roblox could reject or ask you to
+amend if a category doesn't match what they currently ask.
+
 ## 3. Social sharing
 
 Covered by `docs/index.html`'s Open Graph/Twitter tags once GitHub Pages is
