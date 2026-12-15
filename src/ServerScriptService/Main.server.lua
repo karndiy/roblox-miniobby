@@ -1,0 +1,1 @@
+print("MiniObby server started")

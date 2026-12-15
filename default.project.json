@@ -1,0 +1,15 @@
+{
+  "name": "MiniObby",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$path": "src/ServerScriptService"
+    },
+    "Workspace": {
+      "$path": "src/Workspace",
+      "$properties": {
+        "FallenPartsDestroyHeight": -20
+      }
+    }
+  }
+}

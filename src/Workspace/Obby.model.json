@@ -1,0 +1,1983 @@
+{
+  "ClassName": "Folder",
+  "Properties": {},
+  "Children": [
+    {
+      "Name": "Start",
+      "ClassName": "SpawnLocation",
+      "Properties": {
+        "Size": [
+          12,
+          1,
+          12
+        ],
+        "CFrame": [
+          0,
+          5,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "Anchored": true,
+        "Color": [
+          0.25,
+          0.65,
+          0.25
+        ],
+        "Material": "Neon",
+        "Enabled": true,
+        "Neutral": true,
+        "Duration": 0,
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+      },
+      "Children": []
+    },
+    {
+      "Name": "Mission1",
+      "ClassName": "Folder",
+      "Properties": {},
+      "Children": [
+        {
+          "Name": "Platform1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              13,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              23,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              33,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              43,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              53,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Checkpoint",
+          "ClassName": "SpawnLocation",
+          "Properties": {
+            "Size": [
+              8,
+              1,
+              6
+            ],
+            "CFrame": [
+              62,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              1,
+              0.82,
+              0.1
+            ],
+            "Material": "Neon",
+            "Enabled": false,
+            "Neutral": true,
+            "Duration": 0,
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        }
+      ]
+    },
+    {
+      "Name": "Mission2",
+      "ClassName": "Folder",
+      "Properties": {},
+      "Children": [
+        {
+          "Name": "Platform1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              71,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              82,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              93,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              104,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              115,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              126,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Checkpoint",
+          "ClassName": "SpawnLocation",
+          "Properties": {
+            "Size": [
+              7,
+              1,
+              5
+            ],
+            "CFrame": [
+              136,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              1,
+              0.82,
+              0.1
+            ],
+            "Material": "Neon",
+            "Enabled": false,
+            "Neutral": true,
+            "Duration": 0,
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        }
+      ]
+    },
+    {
+      "Name": "Mission3",
+      "ClassName": "Folder",
+      "Properties": {},
+      "Children": [
+        {
+          "Name": "Platform1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              145,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              151.2,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              157.39999999999998,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              163.59999999999997,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              169.79999999999995,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Checkpoint",
+          "ClassName": "SpawnLocation",
+          "Properties": {
+            "Size": [
+              4,
+              1,
+              2
+            ],
+            "CFrame": [
+              174.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              1,
+              0.82,
+              0.1
+            ],
+            "Material": "Neon",
+            "Enabled": false,
+            "Neutral": true,
+            "Duration": 0,
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        }
+      ]
+    },
+    {
+      "Name": "Mission4",
+      "ClassName": "Folder",
+      "Properties": {
+        "Attributes": {
+          "SpinBarNames": {
+            "String": "SpinBar1,SpinBar2"
+          }
+        }
+      },
+      "Children": [
+        {
+          "Name": "Platform1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              183.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              194.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              200.49999999999994,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              205.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              216.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              222.49999999999994,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              227.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Checkpoint",
+          "ClassName": "SpawnLocation",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              237.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              1,
+              0.82,
+              0.1
+            ],
+            "Material": "Neon",
+            "Enabled": false,
+            "Neutral": true,
+            "Duration": 0,
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        }
+      ]
+    },
+    {
+      "Name": "Mission5",
+      "ClassName": "Folder",
+      "Properties": {
+        "Attributes": {
+          "SpinBarNames": {
+            "String": "SpinBar1"
+          }
+        }
+      },
+      "Children": [
+        {
+          "Name": "Platform1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              246.49999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              257.49999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              268.49999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar1",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              273.99999999999994,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              279.49999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              290.49999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              301.49999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "FinishFloor",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              14,
+              1,
+              14
+            ],
+            "CFrame": [
+              312.99999999999994,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Tile_0_0",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  307.74999999999994,
+                  5.6,
+                  -5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_1_0",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  311.24999999999994,
+                  5.6,
+                  -5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_2_0",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  314.74999999999994,
+                  5.6,
+                  -5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_3_0",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  318.24999999999994,
+                  5.6,
+                  -5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_0_1",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  307.74999999999994,
+                  5.6,
+                  -1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_1_1",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  311.24999999999994,
+                  5.6,
+                  -1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_2_1",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  314.74999999999994,
+                  5.6,
+                  -1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_3_1",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  318.24999999999994,
+                  5.6,
+                  -1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_0_2",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  307.74999999999994,
+                  5.6,
+                  1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_1_2",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  311.24999999999994,
+                  5.6,
+                  1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_2_2",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  314.74999999999994,
+                  5.6,
+                  1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_3_2",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  318.24999999999994,
+                  5.6,
+                  1.75,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_0_3",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  307.74999999999994,
+                  5.6,
+                  5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_1_3",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  311.24999999999994,
+                  5.6,
+                  5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_2_3",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  314.74999999999994,
+                  5.6,
+                  5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.95,
+                  0.95,
+                  0.95
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Tile_3_3",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  3.5,
+                  0.2,
+                  3.5
+                ],
+                "CFrame": [
+                  318.24999999999994,
+                  5.6,
+                  5.25,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Anchored": true,
+                "Color": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "Material": "SmoothPlastic",
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Finish",
+          "ClassName": "SpawnLocation",
+          "Properties": {
+            "Size": [
+              4,
+              1,
+              4
+            ],
+            "CFrame": [
+              312.99999999999994,
+              6,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              1,
+              0.75,
+              0.1
+            ],
+            "Material": "Neon",
+            "Enabled": false,
+            "Neutral": true,
+            "Duration": 0,
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Label",
+              "ClassName": "BillboardGui",
+              "Properties": {
+                "Size": {
+                  "UDim2": [
+                    [
+                      0,
+                      200
+                    ],
+                    [
+                      0,
+                      50
+                    ]
+                  ]
+                },
+                "StudsOffset": [
+                  0,
+                  3,
+                  0
+                ],
+                "AlwaysOnTop": true
+              },
+              "Children": [
+                {
+                  "Name": "Text",
+                  "ClassName": "TextLabel",
+                  "Properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          0
+                        ]
+                      ]
+                    },
+                    "BackgroundTransparency": 1,
+                    "Text": "🏁 FINISH! 🚲",
+                    "TextScaled": true,
+                    "Font": "FredokaOne",
+                    "TextColor3": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "TextStrokeTransparency": 0.3
+                  },
+                  "Children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

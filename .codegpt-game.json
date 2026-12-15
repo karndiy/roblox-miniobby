@@ -1,0 +1,20 @@
+{
+  "name": "MiniObby",
+  "engine": "generic",
+  "build": {
+    "cmd": ".\\rojo.exe build default.project.json -o MiniObby.rbxlx"
+  },
+  "launch": {
+    "cmd": "${ROBLOX_STUDIO_EXE}",
+    "args": ["MiniObby.rbxlx"]
+  },
+  "log": {
+    "paths": ["${LOCALAPPDATA}/Roblox/logs/*_Studio_*_last.log"]
+  },
+  "ready": "StudioGameStateType_Edit",
+  "window": "Roblox Studio",
+  "sourceRoots": ["src"],
+  "vars": {
+    "ROBLOX_STUDIO_EXE": "D:/Roblox/Versions/version-1c723b482cbb4ba4/RobloxStudioBeta.exe"
+  }
+}
