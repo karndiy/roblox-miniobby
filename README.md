@@ -29,7 +29,7 @@ fanfare, obstacle hit/whoosh) play throughout.
 
 ## Rounds
 
-Up to **12 players** race together each round (3-minute timer, visible on
+Up to **12 players** race together each round (10-minute timer, visible on
 the sign above the start pad). Everyone resets to the start when a new round
 begins. The first time you cross the finish line each round, a **10x-scale
 golden statue** of your character is added to the permanent **Hall of Fame**

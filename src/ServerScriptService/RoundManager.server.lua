@@ -7,7 +7,7 @@ local startPad = obby:WaitForChild("Start")
 local finishPad = obby:WaitForChild("Mission5"):WaitForChild("Finish")
 local hallOfFame = obby:WaitForChild("HallOfFame")
 
-local ROUND_DURATION = 180 -- seconds
+local ROUND_DURATION = 600 -- seconds (10 min)
 local INTERMISSION_DURATION = 10 -- seconds
 
 local HOF_ORIGIN = Vector3.new(
