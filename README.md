@@ -7,7 +7,7 @@ A free **bike-themed Roblox obby (obstacle course) game** — run, jump, and
 dodge spinning obstacles across 5 missions of increasing difficulty to reach
 the finish line. Built with [Rojo](https://rojo.space/) + Luau.
 
-🔗 **[Play on Roblox](#)** (coming soon) · 🌐 **[Landing page](https://karndiy.github.io/roblox-miniobby/)**
+🔗 **[Play on Roblox](https://www.roblox.com/games/81980902227435/Obby-of-you-bebe)** · 🌐 **[Landing page](https://karndiy.github.io/roblox-miniobby/)**
 
 > roblox obby, bike obby, obstacle course game, roblox mini games, free
 > roblox game, roblox parkour, checkpoint obby, roblox platformer
