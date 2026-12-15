@@ -1,7 +1,16 @@
 # MiniObby 🚲
 
-A bike-themed Roblox obby (obstacle course). Run, jump, and dodge your way
-through 5 missions of increasing difficulty to reach the finish line.
+[![Rojo](https://img.shields.io/badge/built%20with-Rojo-e0a800)](https://rojo.space/)
+[![Roblox](https://img.shields.io/badge/platform-Roblox-000000)](https://www.roblox.com/)
+
+A free **bike-themed Roblox obby (obstacle course) game** — run, jump, and
+dodge spinning obstacles across 5 missions of increasing difficulty to reach
+the finish line. Built with [Rojo](https://rojo.space/) + Luau.
+
+🔗 **[Play on Roblox](#)** (coming soon) · 🌐 **[Landing page](https://karndiy.github.io/roblox-miniobby/)**
+
+> roblox obby, bike obby, obstacle course game, roblox mini games, free
+> roblox game, roblox parkour, checkpoint obby, roblox platformer
 
 ## Missions
 
@@ -17,6 +26,14 @@ Reaching each mission's checkpoint saves it as your respawn point and
 updates your `Mission` leaderstat. Falling off resets you to your last
 checkpoint. Background music and sound effects (checkpoint ding, finish
 fanfare, obstacle hit/whoosh) play throughout.
+
+## Rounds
+
+Up to **12 players** race together each round (3-minute timer, visible on
+the sign above the start pad). Everyone resets to the start when a new round
+begins. The first time you cross the finish line each round, a **10x-scale
+golden statue** of your character is added to the permanent **Hall of Fame**
+plaza past the finish line, with your name, round number, and finish time.
 
 ## Project structure
 

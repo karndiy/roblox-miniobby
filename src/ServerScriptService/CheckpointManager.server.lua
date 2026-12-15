@@ -39,11 +39,7 @@ for _, folder in ipairs(obby:GetChildren()) do
 			end)
 		end
 
-		local finish = folder:FindFirstChild("Finish")
-		if finish then
-			finish.Touched:Connect(function(hit)
-				onCheckpointTouched(finish, missionNumber, hit)
-			end)
-		end
+		-- Mission 5's "Finish" pad is handled by RoundManager (round-end + statue),
+		-- intentionally not connected here to avoid double-handling.
 	end
 end

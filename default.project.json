@@ -11,6 +11,11 @@
         "FallenPartsDestroyHeight": -20
       }
     },
+    "Players": {
+      "$properties": {
+        "MaxPlayers": 12
+      }
+    },
     "SoundService": {
       "BackgroundMusic": {
         "$className": "Sound",

@@ -38,7 +38,63 @@
         "TopSurface": "Smooth",
         "BottomSurface": "Smooth"
       },
-      "Children": []
+      "Children": [
+        {
+          "Name": "RoundStatus",
+          "ClassName": "BillboardGui",
+          "Properties": {
+            "Size": {
+              "UDim2": [
+                [
+                  0,
+                  320
+                ],
+                [
+                  0,
+                  90
+                ]
+              ]
+            },
+            "StudsOffset": [
+              0,
+              10,
+              0
+            ],
+            "AlwaysOnTop": true
+          },
+          "Children": [
+            {
+              "Name": "Text",
+              "ClassName": "TextLabel",
+              "Properties": {
+                "Size": {
+                  "UDim2": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                },
+                "BackgroundTransparency": 1,
+                "Text": "Loading...",
+                "TextScaled": true,
+                "Font": "FredokaOne",
+                "TextColor3": [
+                  1,
+                  0.9,
+                  0.3
+                ],
+                "TextStrokeTransparency": 0.3
+              },
+              "Children": []
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Mission1",
@@ -2126,6 +2182,154 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "Name": "HallOfFame",
+      "ClassName": "Folder",
+      "Properties": {
+        "Attributes": {
+          "OriginX": {
+            "Float64": 268.99999999999994
+          },
+          "OriginY": {
+            "Float64": 5
+          },
+          "OriginZ": {
+            "Float64": 0
+          },
+          "RowSpacing": {
+            "Float64": 60
+          }
+        }
+      },
+      "Children": [
+        {
+          "Name": "Sign",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              2,
+              10,
+              132
+            ],
+            "CFrame": [
+              258.99999999999994,
+              10,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.4,
+              0.3,
+              0.1
+            ],
+            "Material": "Wood",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Title",
+              "ClassName": "BillboardGui",
+              "Properties": {
+                "Size": {
+                  "UDim2": [
+                    [
+                      0,
+                      500
+                    ],
+                    [
+                      0,
+                      100
+                    ]
+                  ]
+                },
+                "StudsOffset": [
+                  0,
+                  6,
+                  0
+                ],
+                "AlwaysOnTop": true
+              },
+              "Children": [
+                {
+                  "Name": "Text",
+                  "ClassName": "TextLabel",
+                  "Properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          1,
+                          0
+                        ],
+                        [
+                          1,
+                          0
+                        ]
+                      ]
+                    },
+                    "BackgroundTransparency": 1,
+                    "Text": "🏆 HALL OF FAME 🏆",
+                    "TextScaled": true,
+                    "Font": "FredokaOne",
+                    "TextColor3": [
+                      1,
+                      0.85,
+                      0.2
+                    ],
+                    "TextStrokeTransparency": 0.3
+                  },
+                  "Children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Floor",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              600,
+              1,
+              220
+            ],
+            "CFrame": [
+              539,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.12,
+              0.12,
+              0.14
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
         }
       ]
     }
