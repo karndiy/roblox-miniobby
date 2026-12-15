@@ -40,6 +40,19 @@ Creator Dashboard's Basic Info page:
 - **Search tags / keywords** (if the dashboard offers a tags field): bike,
   obby, obstacle course, checkpoint, parkour, mini game, race, 5 stages
 
+### Icon + thumbnails
+
+`branding/` has ready-to-upload images (built as HTML/CSS and rendered to
+PNG, not photos of actual gameplay — swap in real gameplay captures later
+if you want, but these work fine to publish with):
+
+- `icon.png` (512x512) — the experience icon. Creator Dashboard → your
+  experience → **Basic Info** → click the icon thumbnail → upload.
+- `thumbnail-1-hero.png`, `thumbnail-2-missions.png`,
+  `thumbnail-3-multiplayer.png` (all 1920x1080) — Creator Dashboard →
+  **Thumbnails & Video** → upload in that order (the first one shown is
+  what the game-browse grid uses, so keep `thumbnail-1-hero.png` first).
+
 Once published, update the "Play on Roblox" links in `README.md` and
 `docs/index.html` (currently `#` placeholders) with the real
 `https://www.roblox.com/games/<id>/...` URL, and swap `docs/og-image.png`
