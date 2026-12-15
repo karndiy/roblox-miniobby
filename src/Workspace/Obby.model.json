@@ -256,7 +256,21 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Ding",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/electronicpingshort.wav",
+                "Volume": 1.2,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 40,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         }
       ]
     },
@@ -511,7 +525,21 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Ding",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/electronicpingshort.wav",
+                "Volume": 1.2,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 40,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         }
       ]
     },
@@ -731,7 +759,21 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Ding",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/electronicpingshort.wav",
+                "Volume": 1.2,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 40,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         }
       ]
     },
@@ -849,7 +891,34 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         },
         {
           "Name": "Platform3",
@@ -954,7 +1023,34 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         },
         {
           "Name": "Platform5",
@@ -1027,7 +1123,21 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Ding",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/electronicpingshort.wav",
+                "Volume": 1.2,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 40,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         }
       ]
     },
@@ -1180,7 +1290,34 @@
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
-          "Children": []
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
         },
         {
           "Name": "Platform4",
@@ -1920,6 +2057,19 @@
             "BottomSurface": "Smooth"
           },
           "Children": [
+            {
+              "Name": "Victory",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/victory.wav",
+                "Volume": 1.3,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 50,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
             {
               "Name": "Label",
               "ClassName": "BillboardGui",

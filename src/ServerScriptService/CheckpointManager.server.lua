@@ -20,6 +20,11 @@ local function onCheckpointTouched(checkpoint, missionNumber, hit)
 	local mission = getMissionStat(player)
 	if mission and mission.Value < missionNumber then
 		mission.Value = missionNumber
+
+		local cue = checkpoint:FindFirstChildWhichIsA("Sound")
+		if cue then
+			cue:Play()
+		end
 	end
 end
 

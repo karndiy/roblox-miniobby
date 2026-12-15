@@ -10,6 +10,17 @@
       "$properties": {
         "FallenPartsDestroyHeight": -20
       }
+    },
+    "SoundService": {
+      "BackgroundMusic": {
+        "$className": "Sound",
+        "$properties": {
+          "SoundId": "rbxassetid://129848387974654",
+          "Volume": 0.5,
+          "Looped": true,
+          "Playing": true
+        }
+      }
     }
   }
 }
