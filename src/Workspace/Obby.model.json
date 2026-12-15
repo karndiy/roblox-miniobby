@@ -277,6 +277,531 @@
           "Children": []
         },
         {
+          "Name": "Platform6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              63,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform7",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              73,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform8",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              83,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform9",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              93,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform10",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              103,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform11",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              113,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform12",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              123,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform13",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              133,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform14",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              143,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform15",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              153,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform16",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              163,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform17",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              173,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform18",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              183,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform19",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              193,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform20",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              6
+            ],
+            "CFrame": [
+              203,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
           "Name": "Checkpoint",
           "ClassName": "SpawnLocation",
           "Properties": {
@@ -286,7 +811,7 @@
               6
             ],
             "CFrame": [
-              62,
+              212,
               5,
               0,
               1,
@@ -345,7 +870,7 @@
               5
             ],
             "CFrame": [
-              71,
+              221,
               5,
               0,
               1,
@@ -380,7 +905,7 @@
               5
             ],
             "CFrame": [
-              82,
+              232,
               7,
               0,
               1,
@@ -415,7 +940,7 @@
               5
             ],
             "CFrame": [
-              93,
+              243,
               5,
               0,
               1,
@@ -450,7 +975,7 @@
               5
             ],
             "CFrame": [
-              104,
+              254,
               7,
               0,
               1,
@@ -485,7 +1010,7 @@
               5
             ],
             "CFrame": [
-              115,
+              265,
               5,
               0,
               1,
@@ -520,7 +1045,637 @@
               5
             ],
             "CFrame": [
-              126,
+              276,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform7",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              287,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform8",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              298,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform9",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              309,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform10",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              320,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform11",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              331,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform12",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              342,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform13",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              353,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform14",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              364,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform15",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              375,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform16",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              386,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform17",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              397,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform18",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              408,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform19",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              419,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform20",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              430,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform21",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              441,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform22",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              452,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform23",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              463,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform24",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              5
+            ],
+            "CFrame": [
+              474,
               7,
               0,
               1,
@@ -555,7 +1710,7 @@
               5
             ],
             "CFrame": [
-              136,
+              484,
               5,
               0,
               1,
@@ -614,7 +1769,7 @@
               2
             ],
             "CFrame": [
-              145,
+              493,
               5,
               0,
               1,
@@ -649,7 +1804,7 @@
               2
             ],
             "CFrame": [
-              151.2,
+              499.2,
               5,
               0,
               1,
@@ -684,7 +1839,7 @@
               2
             ],
             "CFrame": [
-              157.39999999999998,
+              505.4,
               5,
               0,
               1,
@@ -719,7 +1874,7 @@
               2
             ],
             "CFrame": [
-              163.59999999999997,
+              511.59999999999997,
               5,
               0,
               1,
@@ -754,7 +1909,532 @@
               2
             ],
             "CFrame": [
-              169.79999999999995,
+              517.8,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              524,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform7",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              530.2,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform8",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              536.4000000000001,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform9",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              542.6000000000001,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform10",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              548.8000000000002,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform11",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              555.0000000000002,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform12",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              561.2000000000003,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform13",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              567.4000000000003,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform14",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              573.6000000000004,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform15",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              579.8000000000004,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform16",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              586.0000000000005,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform17",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              592.2000000000005,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform18",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              598.4000000000005,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform19",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              604.6000000000006,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform20",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              610.8000000000006,
               5,
               0,
               1,
@@ -789,7 +2469,7 @@
               2
             ],
             "CFrame": [
-              174.99999999999994,
+              616.0000000000007,
               5,
               0,
               1,
@@ -839,7 +2519,7 @@
       "Properties": {
         "Attributes": {
           "SpinBarNames": {
-            "String": "SpinBar1,SpinBar2"
+            "String": "SpinBar1,SpinBar2,SpinBar3,SpinBar4,SpinBar5,SpinBar6,SpinBar7,SpinBar8,SpinBar9,SpinBar10"
           }
         }
       },
@@ -854,7 +2534,7 @@
               4
             ],
             "CFrame": [
-              183.99999999999994,
+              625.0000000000007,
               5,
               0,
               1,
@@ -889,7 +2569,7 @@
               4
             ],
             "CFrame": [
-              194.99999999999994,
+              636.0000000000007,
               5,
               0,
               1,
@@ -924,7 +2604,7 @@
               1
             ],
             "CFrame": [
-              200.49999999999994,
+              641.5000000000007,
               7,
               0,
               1,
@@ -986,7 +2666,7 @@
               4
             ],
             "CFrame": [
-              205.99999999999994,
+              647.0000000000007,
               5,
               0,
               1,
@@ -1021,7 +2701,7 @@
               4
             ],
             "CFrame": [
-              216.99999999999994,
+              658.0000000000007,
               5,
               0,
               1,
@@ -1056,7 +2736,7 @@
               1
             ],
             "CFrame": [
-              222.49999999999994,
+              663.5000000000007,
               7,
               0,
               1,
@@ -1118,7 +2798,7 @@
               4
             ],
             "CFrame": [
-              227.99999999999994,
+              669.0000000000007,
               5,
               0,
               1,
@@ -1144,6 +2824,1027 @@
           "Children": []
         },
         {
+          "Name": "Platform6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              680.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              685.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform7",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              691.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform8",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              702.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              707.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform9",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              713.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform10",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              724.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              729.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform11",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              735.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform12",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              746.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              751.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform13",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              757.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform14",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              768.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar7",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              773.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform15",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              779.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform16",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              790.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar8",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              795.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform17",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              801.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform18",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              812.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar9",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              817.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform19",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              823.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform20",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              4
+            ],
+            "CFrame": [
+              834.0000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar10",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              839.5000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
           "Name": "Checkpoint",
           "ClassName": "SpawnLocation",
           "Properties": {
@@ -1153,7 +3854,7 @@
               4
             ],
             "CFrame": [
-              237.99999999999994,
+              844.0000000000007,
               5,
               0,
               1,
@@ -1203,7 +3904,7 @@
       "Properties": {
         "Attributes": {
           "SpinBarNames": {
-            "String": "SpinBar1"
+            "String": "SpinBar1,SpinBar2,SpinBar3,SpinBar4,SpinBar5,SpinBar6"
           }
         }
       },
@@ -1218,7 +3919,7 @@
               3
             ],
             "CFrame": [
-              246.49999999999994,
+              852.5000000000007,
               5,
               0,
               1,
@@ -1253,7 +3954,7 @@
               3
             ],
             "CFrame": [
-              257.49999999999994,
+              863.5000000000007,
               5,
               0,
               1,
@@ -1288,7 +3989,7 @@
               3
             ],
             "CFrame": [
-              268.49999999999994,
+              874.5000000000007,
               5,
               0,
               1,
@@ -1323,7 +4024,7 @@
               1
             ],
             "CFrame": [
-              273.99999999999994,
+              880.0000000000007,
               7,
               0,
               1,
@@ -1385,7 +4086,7 @@
               3
             ],
             "CFrame": [
-              279.49999999999994,
+              885.5000000000007,
               5,
               0,
               1,
@@ -1420,7 +4121,7 @@
               3
             ],
             "CFrame": [
-              290.49999999999994,
+              896.5000000000007,
               5,
               0,
               1,
@@ -1455,7 +4156,947 @@
               3
             ],
             "CFrame": [
-              301.49999999999994,
+              907.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform7",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              918.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar2",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              924.0000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform8",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              929.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform9",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              940.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform10",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              951.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform11",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              962.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar3",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              968.0000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform12",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              973.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform13",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              984.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform14",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              995.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform15",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1006.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar4",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              1012.0000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform16",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1017.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform17",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1028.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform18",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1039.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform19",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1050.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar5",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              1056.0000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform20",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1061.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform21",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1072.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform22",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1083.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform23",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1094.5000000000007,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.14,
+              0.14,
+              0.16
+            ],
+            "Material": "Asphalt",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "SpinBar6",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10,
+              1,
+              1
+            ],
+            "CFrame": [
+              1100.0000000000007,
+              7,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.85,
+              0.15,
+              0.1
+            ],
+            "Material": "Neon",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": [
+            {
+              "Name": "Hit",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/hit.wav",
+                "Volume": 1,
+                "Looped": false,
+                "Playing": false,
+                "RollOffMaxDistance": 30,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            },
+            {
+              "Name": "Whoosh",
+              "ClassName": "Sound",
+              "Properties": {
+                "SoundId": "rbxasset://sounds/swoosh.wav",
+                "Volume": 0.4,
+                "Looped": true,
+                "Playing": true,
+                "RollOffMaxDistance": 25,
+                "RollOffMinDistance": 5
+              },
+              "Children": []
+            }
+          ]
+        },
+        {
+          "Name": "Platform24",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5,
+              1,
+              3
+            ],
+            "CFrame": [
+              1105.5000000000007,
               5,
               0,
               1,
@@ -1490,7 +5131,7 @@
               8
             ],
             "CFrame": [
-              312.99999999999994,
+              1117.0000000000007,
               5,
               0,
               1,
@@ -1524,7 +5165,7 @@
                   2
                 ],
                 "CFrame": [
-                  309.99999999999994,
+                  1114.0000000000007,
                   5.6,
                   -3,
                   1,
@@ -1559,7 +5200,7 @@
                   2
                 ],
                 "CFrame": [
-                  311.99999999999994,
+                  1116.0000000000007,
                   5.6,
                   -3,
                   1,
@@ -1594,7 +5235,7 @@
                   2
                 ],
                 "CFrame": [
-                  313.99999999999994,
+                  1118.0000000000007,
                   5.6,
                   -3,
                   1,
@@ -1629,7 +5270,7 @@
                   2
                 ],
                 "CFrame": [
-                  315.99999999999994,
+                  1120.0000000000007,
                   5.6,
                   -3,
                   1,
@@ -1664,7 +5305,7 @@
                   2
                 ],
                 "CFrame": [
-                  309.99999999999994,
+                  1114.0000000000007,
                   5.6,
                   -1,
                   1,
@@ -1699,7 +5340,7 @@
                   2
                 ],
                 "CFrame": [
-                  311.99999999999994,
+                  1116.0000000000007,
                   5.6,
                   -1,
                   1,
@@ -1734,7 +5375,7 @@
                   2
                 ],
                 "CFrame": [
-                  313.99999999999994,
+                  1118.0000000000007,
                   5.6,
                   -1,
                   1,
@@ -1769,7 +5410,7 @@
                   2
                 ],
                 "CFrame": [
-                  315.99999999999994,
+                  1120.0000000000007,
                   5.6,
                   -1,
                   1,
@@ -1804,7 +5445,7 @@
                   2
                 ],
                 "CFrame": [
-                  309.99999999999994,
+                  1114.0000000000007,
                   5.6,
                   1,
                   1,
@@ -1839,7 +5480,7 @@
                   2
                 ],
                 "CFrame": [
-                  311.99999999999994,
+                  1116.0000000000007,
                   5.6,
                   1,
                   1,
@@ -1874,7 +5515,7 @@
                   2
                 ],
                 "CFrame": [
-                  313.99999999999994,
+                  1118.0000000000007,
                   5.6,
                   1,
                   1,
@@ -1909,7 +5550,7 @@
                   2
                 ],
                 "CFrame": [
-                  315.99999999999994,
+                  1120.0000000000007,
                   5.6,
                   1,
                   1,
@@ -1944,7 +5585,7 @@
                   2
                 ],
                 "CFrame": [
-                  309.99999999999994,
+                  1114.0000000000007,
                   5.6,
                   3,
                   1,
@@ -1979,7 +5620,7 @@
                   2
                 ],
                 "CFrame": [
-                  311.99999999999994,
+                  1116.0000000000007,
                   5.6,
                   3,
                   1,
@@ -2014,7 +5655,7 @@
                   2
                 ],
                 "CFrame": [
-                  313.99999999999994,
+                  1118.0000000000007,
                   5.6,
                   3,
                   1,
@@ -2049,7 +5690,7 @@
                   2
                 ],
                 "CFrame": [
-                  315.99999999999994,
+                  1120.0000000000007,
                   5.6,
                   3,
                   1,
@@ -2086,7 +5727,7 @@
               4
             ],
             "CFrame": [
-              312.99999999999994,
+              1117.0000000000007,
               5,
               0,
               1,
@@ -2191,7 +5832,7 @@
       "Properties": {
         "Attributes": {
           "OriginX": {
-            "Float64": 268.99999999999994
+            "Float64": 875.0000000000007
           },
           "OriginY": {
             "Float64": 5
@@ -2215,7 +5856,7 @@
               132
             ],
             "CFrame": [
-              258.99999999999994,
+              865.0000000000007,
               10,
               0,
               1,
@@ -2306,7 +5947,7 @@
               220
             ],
             "CFrame": [
-              539,
+              1145.0000000000007,
               5,
               0,
               1,
