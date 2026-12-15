@@ -126,11 +126,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -161,11 +161,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.4997,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -196,11 +196,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.6194,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -231,11 +231,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.7391,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -266,11 +266,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.8588,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -301,11 +301,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.9215,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -336,11 +336,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.8017999999999998,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -371,11 +371,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.6820999999999999,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -406,11 +406,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.5623999999999998,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -441,11 +441,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.44269999999999987,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -476,11 +476,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.43700000000000006
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -511,11 +511,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.5567000000000001
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -546,11 +546,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.6764000000000002
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -581,11 +581,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.7961000000000003
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -616,11 +616,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.9158000000000002
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -651,151 +651,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.8644999999999998,
+              0.95
             ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform17",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              6
-            ],
-            "CFrame": [
-              173,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform18",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              6
-            ],
-            "CFrame": [
-              183,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform19",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              6
-            ],
-            "CFrame": [
-              193,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform20",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              6
-            ],
-            "CFrame": [
-              203,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -811,7 +671,7 @@
               6
             ],
             "CFrame": [
-              212,
+              172,
               5,
               0,
               1,
@@ -870,7 +730,7 @@
               5
             ],
             "CFrame": [
-              221,
+              181,
               5,
               0,
               1,
@@ -885,11 +745,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.7447999999999998,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -905,7 +765,7 @@
               5
             ],
             "CFrame": [
-              232,
+              192,
               7,
               0,
               1,
@@ -920,11 +780,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.6250999999999999,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -940,7 +800,7 @@
               5
             ],
             "CFrame": [
-              243,
+              203,
               5,
               0,
               1,
@@ -955,11 +815,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.5053999999999996,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -975,7 +835,7 @@
               5
             ],
             "CFrame": [
-              254,
+              214,
               7,
               0,
               1,
@@ -990,11 +850,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.3856999999999999,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1010,7 +870,7 @@
               5
             ],
             "CFrame": [
-              265,
+              225,
               5,
               0,
               1,
@@ -1025,11 +885,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.4940000000000001,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1045,7 +905,7 @@
               5
             ],
             "CFrame": [
-              276,
+              236,
               7,
               0,
               1,
@@ -1060,11 +920,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.6137000000000001,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1080,7 +940,7 @@
               5
             ],
             "CFrame": [
-              287,
+              247,
               5,
               0,
               1,
@@ -1095,11 +955,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.7333999999999999,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1115,7 +975,7 @@
               5
             ],
             "CFrame": [
-              298,
+              258,
               7,
               0,
               1,
@@ -1130,11 +990,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.8531,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1150,7 +1010,7 @@
               5
             ],
             "CFrame": [
-              309,
+              269,
               5,
               0,
               1,
@@ -1165,11 +1025,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.9271999999999994
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1185,7 +1045,7 @@
               5
             ],
             "CFrame": [
-              320,
+              280,
               7,
               0,
               1,
@@ -1200,11 +1060,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.8074999999999994
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1220,7 +1080,7 @@
               5
             ],
             "CFrame": [
-              331,
+              291,
               5,
               0,
               1,
@@ -1235,11 +1095,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.6877999999999995
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1255,7 +1115,7 @@
               5
             ],
             "CFrame": [
-              342,
+              302,
               7,
               0,
               1,
@@ -1270,11 +1130,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.5681
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1290,7 +1150,7 @@
               5
             ],
             "CFrame": [
-              353,
+              313,
               5,
               0,
               1,
@@ -1305,11 +1165,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.4483999999999995
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1325,7 +1185,7 @@
               5
             ],
             "CFrame": [
-              364,
+              324,
               7,
               0,
               1,
@@ -1340,11 +1200,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.43130000000000046,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1360,7 +1220,7 @@
               5
             ],
             "CFrame": [
-              375,
+              335,
               5,
               0,
               1,
@@ -1375,326 +1235,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.5510000000000002,
+              0.38
             ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform16",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              386,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform17",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              397,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform18",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              408,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform19",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              419,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform20",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              430,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform21",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              441,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform22",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              452,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform23",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              463,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform24",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              5
-            ],
-            "CFrame": [
-              474,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1710,7 +1255,7 @@
               5
             ],
             "CFrame": [
-              484,
+              345,
               5,
               0,
               1,
@@ -1769,7 +1314,7 @@
               2
             ],
             "CFrame": [
-              493,
+              354,
               5,
               0,
               1,
@@ -1784,11 +1329,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.6707000000000005,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1804,7 +1349,7 @@
               2
             ],
             "CFrame": [
-              499.2,
+              360.2,
               5,
               0,
               1,
@@ -1819,11 +1364,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.7904000000000003,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1839,7 +1384,7 @@
               2
             ],
             "CFrame": [
-              505.4,
+              366.4,
               5,
               0,
               1,
@@ -1854,11 +1399,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.9101,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1874,7 +1419,7 @@
               2
             ],
             "CFrame": [
-              511.59999999999997,
+              372.59999999999997,
               5,
               0,
               1,
@@ -1889,11 +1434,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.8701999999999993,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1909,7 +1454,7 @@
               2
             ],
             "CFrame": [
-              517.8,
+              378.79999999999995,
               5,
               0,
               1,
@@ -1924,11 +1469,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.7504999999999997,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1944,7 +1489,7 @@
               2
             ],
             "CFrame": [
-              524,
+              384.99999999999994,
               5,
               0,
               1,
@@ -1959,11 +1504,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.6307999999999993,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -1979,7 +1524,7 @@
               2
             ],
             "CFrame": [
-              530.2,
+              391.19999999999993,
               5,
               0,
               1,
@@ -1994,11 +1539,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.5110999999999994,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2014,7 +1559,7 @@
               2
             ],
             "CFrame": [
-              536.4000000000001,
+              397.3999999999999,
               5,
               0,
               1,
@@ -2029,11 +1574,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.3913999999999998,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2049,7 +1594,7 @@
               2
             ],
             "CFrame": [
-              542.6000000000001,
+              403.5999999999999,
               5,
               0,
               1,
@@ -2064,11 +1609,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.48830000000000073
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2084,7 +1629,7 @@
               2
             ],
             "CFrame": [
-              548.8000000000002,
+              409.7999999999999,
               5,
               0,
               1,
@@ -2099,11 +1644,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.6080000000000005
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2119,7 +1664,7 @@
               2
             ],
             "CFrame": [
-              555.0000000000002,
+              415.9999999999999,
               5,
               0,
               1,
@@ -2134,11 +1679,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.7277000000000002
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2154,7 +1699,7 @@
               2
             ],
             "CFrame": [
-              561.2000000000003,
+              422.1999999999999,
               5,
               0,
               1,
@@ -2169,11 +1714,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.8474000000000006
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2189,7 +1734,7 @@
               2
             ],
             "CFrame": [
-              567.4000000000003,
+              428.39999999999986,
               5,
               0,
               1,
@@ -2204,11 +1749,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.9328999999999995,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2224,7 +1769,7 @@
               2
             ],
             "CFrame": [
-              573.6000000000004,
+              434.59999999999985,
               5,
               0,
               1,
@@ -2239,11 +1784,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.8131999999999998,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2259,7 +1804,7 @@
               2
             ],
             "CFrame": [
-              579.8000000000004,
+              440.79999999999984,
               5,
               0,
               1,
@@ -2274,11 +1819,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.6934999999999993,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2294,7 +1839,7 @@
               2
             ],
             "CFrame": [
-              586.0000000000005,
+              446.99999999999983,
               5,
               0,
               1,
@@ -2309,11 +1854,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.5737999999999996,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2329,7 +1874,7 @@
               2
             ],
             "CFrame": [
-              592.2000000000005,
+              453.1999999999998,
               5,
               0,
               1,
@@ -2344,11 +1889,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.4540999999999992,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2364,7 +1909,7 @@
               2
             ],
             "CFrame": [
-              598.4000000000005,
+              459.3999999999998,
               5,
               0,
               1,
@@ -2379,11 +1924,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.4256000000000006,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2399,7 +1944,7 @@
               2
             ],
             "CFrame": [
-              604.6000000000006,
+              465.5999999999998,
               5,
               0,
               1,
@@ -2414,11 +1959,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.5453000000000005,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2434,7 +1979,7 @@
               2
             ],
             "CFrame": [
-              610.8000000000006,
+              471.7999999999998,
               5,
               0,
               1,
@@ -2449,11 +1994,221 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.665000000000001,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform21",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              477.9999999999998,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.7847000000000004,
+              0.38,
+              0.95
+            ],
+            "Material": "SmoothPlastic",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform22",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              484.19999999999976,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.904400000000001,
+              0.38,
+              0.95
+            ],
+            "Material": "SmoothPlastic",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform23",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              490.39999999999975,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.95,
+              0.38,
+              0.8758999999999995
+            ],
+            "Material": "SmoothPlastic",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform24",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              496.59999999999974,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.95,
+              0.38,
+              0.7561999999999995
+            ],
+            "Material": "SmoothPlastic",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform25",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              502.7999999999997,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.95,
+              0.38,
+              0.6364999999999991
+            ],
+            "Material": "SmoothPlastic",
+            "TopSurface": "Smooth",
+            "BottomSurface": "Smooth"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Platform26",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              1,
+              2
+            ],
+            "CFrame": [
+              508.9999999999997,
+              5,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Anchored": true,
+            "Color": [
+              0.95,
+              0.38,
+              0.5167999999999991
+            ],
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2469,7 +2224,7 @@
               2
             ],
             "CFrame": [
-              616.0000000000007,
+              514.1999999999997,
               5,
               0,
               1,
@@ -2519,7 +2274,7 @@
       "Properties": {
         "Attributes": {
           "SpinBarNames": {
-            "String": "SpinBar1,SpinBar2,SpinBar3,SpinBar4,SpinBar5,SpinBar6,SpinBar7,SpinBar8,SpinBar9,SpinBar10"
+            "String": "SpinBar1,SpinBar2,SpinBar3,SpinBar4,SpinBar5,SpinBar6,SpinBar7"
           }
         }
       },
@@ -2534,7 +2289,7 @@
               4
             ],
             "CFrame": [
-              625.0000000000007,
+              523.1999999999997,
               5,
               0,
               1,
@@ -2549,11 +2304,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.3970999999999996
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2569,7 +2324,7 @@
               4
             ],
             "CFrame": [
-              636.0000000000007,
+              534.1999999999997,
               5,
               0,
               1,
@@ -2584,11 +2339,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.4826000000000008,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2604,7 +2359,7 @@
               1
             ],
             "CFrame": [
-              641.5000000000007,
+              539.6999999999997,
               7,
               0,
               1,
@@ -2666,7 +2421,7 @@
               4
             ],
             "CFrame": [
-              647.0000000000007,
+              545.1999999999997,
               5,
               0,
               1,
@@ -2681,11 +2436,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.6023000000000014,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2701,7 +2456,7 @@
               4
             ],
             "CFrame": [
-              658.0000000000007,
+              556.1999999999997,
               5,
               0,
               1,
@@ -2716,11 +2471,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.7220000000000003,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2736,7 +2491,7 @@
               1
             ],
             "CFrame": [
-              663.5000000000007,
+              561.6999999999997,
               7,
               0,
               1,
@@ -2798,7 +2553,7 @@
               4
             ],
             "CFrame": [
-              669.0000000000007,
+              567.1999999999997,
               5,
               0,
               1,
@@ -2813,11 +2568,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.8417000000000007,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2833,7 +2588,7 @@
               4
             ],
             "CFrame": [
-              680.0000000000007,
+              578.1999999999997,
               5,
               0,
               1,
@@ -2848,11 +2603,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.9385999999999987,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2868,7 +2623,7 @@
               1
             ],
             "CFrame": [
-              685.5000000000007,
+              583.6999999999997,
               7,
               0,
               1,
@@ -2930,7 +2685,7 @@
               4
             ],
             "CFrame": [
-              691.0000000000007,
+              589.1999999999997,
               5,
               0,
               1,
@@ -2945,11 +2700,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.8188999999999997,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -2965,7 +2720,7 @@
               4
             ],
             "CFrame": [
-              702.0000000000007,
+              600.1999999999997,
               5,
               0,
               1,
@@ -2980,11 +2735,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.6991999999999994,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3000,7 +2755,7 @@
               1
             ],
             "CFrame": [
-              707.5000000000007,
+              605.6999999999997,
               7,
               0,
               1,
@@ -3062,7 +2817,7 @@
               4
             ],
             "CFrame": [
-              713.0000000000007,
+              611.1999999999997,
               5,
               0,
               1,
@@ -3077,11 +2832,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.5794999999999988,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3097,7 +2852,7 @@
               4
             ],
             "CFrame": [
-              724.0000000000007,
+              622.1999999999997,
               5,
               0,
               1,
@@ -3112,11 +2867,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.4597999999999999,
+              0.95,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3132,7 +2887,7 @@
               1
             ],
             "CFrame": [
-              729.5000000000007,
+              627.6999999999997,
               7,
               0,
               1,
@@ -3194,7 +2949,7 @@
               4
             ],
             "CFrame": [
-              735.0000000000007,
+              633.1999999999997,
               5,
               0,
               1,
@@ -3209,11 +2964,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.41990000000000066
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3229,7 +2984,7 @@
               4
             ],
             "CFrame": [
-              746.0000000000007,
+              644.1999999999997,
               5,
               0,
               1,
@@ -3244,11 +2999,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.5396000000000011
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3264,7 +3019,7 @@
               1
             ],
             "CFrame": [
-              751.5000000000007,
+              649.6999999999997,
               7,
               0,
               1,
@@ -3326,7 +3081,7 @@
               4
             ],
             "CFrame": [
-              757.0000000000007,
+              655.1999999999997,
               5,
               0,
               1,
@@ -3341,11 +3096,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.6593000000000001
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3361,7 +3116,7 @@
               4
             ],
             "CFrame": [
-              768.0000000000007,
+              666.1999999999997,
               5,
               0,
               1,
@@ -3376,11 +3131,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.7790000000000006
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3396,7 +3151,7 @@
               1
             ],
             "CFrame": [
-              773.5000000000007,
+              671.6999999999997,
               7,
               0,
               1,
@@ -3458,7 +3213,7 @@
               4
             ],
             "CFrame": [
-              779.0000000000007,
+              677.1999999999997,
               5,
               0,
               1,
@@ -3473,376 +3228,15 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.95,
+              0.898700000000001
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
           "Children": []
-        },
-        {
-          "Name": "Platform16",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              4
-            ],
-            "CFrame": [
-              790.0000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "SpinBar8",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              10,
-              1,
-              1
-            ],
-            "CFrame": [
-              795.5000000000007,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.85,
-              0.15,
-              0.1
-            ],
-            "Material": "Neon",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": [
-            {
-              "Name": "Hit",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/hit.wav",
-                "Volume": 1,
-                "Looped": false,
-                "Playing": false,
-                "RollOffMaxDistance": 30,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            },
-            {
-              "Name": "Whoosh",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/swoosh.wav",
-                "Volume": 0.4,
-                "Looped": true,
-                "Playing": true,
-                "RollOffMaxDistance": 25,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            }
-          ]
-        },
-        {
-          "Name": "Platform17",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              4
-            ],
-            "CFrame": [
-              801.0000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform18",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              4
-            ],
-            "CFrame": [
-              812.0000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "SpinBar9",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              10,
-              1,
-              1
-            ],
-            "CFrame": [
-              817.5000000000007,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.85,
-              0.15,
-              0.1
-            ],
-            "Material": "Neon",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": [
-            {
-              "Name": "Hit",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/hit.wav",
-                "Volume": 1,
-                "Looped": false,
-                "Playing": false,
-                "RollOffMaxDistance": 30,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            },
-            {
-              "Name": "Whoosh",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/swoosh.wav",
-                "Volume": 0.4,
-                "Looped": true,
-                "Playing": true,
-                "RollOffMaxDistance": 25,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            }
-          ]
-        },
-        {
-          "Name": "Platform19",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              4
-            ],
-            "CFrame": [
-              823.0000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform20",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              6,
-              1,
-              4
-            ],
-            "CFrame": [
-              834.0000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "SpinBar10",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              10,
-              1,
-              1
-            ],
-            "CFrame": [
-              839.5000000000007,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.85,
-              0.15,
-              0.1
-            ],
-            "Material": "Neon",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": [
-            {
-              "Name": "Hit",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/hit.wav",
-                "Volume": 1,
-                "Looped": false,
-                "Playing": false,
-                "RollOffMaxDistance": 30,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            },
-            {
-              "Name": "Whoosh",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/swoosh.wav",
-                "Volume": 0.4,
-                "Looped": true,
-                "Playing": true,
-                "RollOffMaxDistance": 25,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            }
-          ]
         },
         {
           "Name": "Checkpoint",
@@ -3854,7 +3248,7 @@
               4
             ],
             "CFrame": [
-              844.0000000000007,
+              687.1999999999997,
               5,
               0,
               1,
@@ -3904,7 +3298,7 @@
       "Properties": {
         "Attributes": {
           "SpinBarNames": {
-            "String": "SpinBar1,SpinBar2,SpinBar3,SpinBar4,SpinBar5,SpinBar6"
+            "String": "SpinBar1,SpinBar2,SpinBar3,SpinBar4"
           }
         }
       },
@@ -3919,7 +3313,7 @@
               3
             ],
             "CFrame": [
-              852.5000000000007,
+              695.6999999999997,
               5,
               0,
               1,
@@ -3934,11 +3328,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.8815999999999984,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3954,7 +3348,7 @@
               3
             ],
             "CFrame": [
-              863.5000000000007,
+              706.6999999999997,
               5,
               0,
               1,
@@ -3969,11 +3363,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.7618999999999994,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -3989,7 +3383,7 @@
               3
             ],
             "CFrame": [
-              874.5000000000007,
+              717.6999999999997,
               5,
               0,
               1,
@@ -4004,11 +3398,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.642199999999999,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4024,7 +3418,7 @@
               1
             ],
             "CFrame": [
-              880.0000000000007,
+              723.1999999999997,
               7,
               0,
               1,
@@ -4086,7 +3480,7 @@
               3
             ],
             "CFrame": [
-              885.5000000000007,
+              728.6999999999997,
               5,
               0,
               1,
@@ -4101,11 +3495,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.5224999999999985,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4121,7 +3515,7 @@
               3
             ],
             "CFrame": [
-              896.5000000000007,
+              739.6999999999997,
               5,
               0,
               1,
@@ -4136,11 +3530,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.38,
+              0.4027999999999995,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4156,7 +3550,7 @@
               3
             ],
             "CFrame": [
-              907.5000000000007,
+              750.6999999999997,
               5,
               0,
               1,
@@ -4171,11 +3565,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.47690000000000105,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4191,7 +3585,7 @@
               3
             ],
             "CFrame": [
-              918.5000000000007,
+              761.6999999999997,
               5,
               0,
               1,
@@ -4206,11 +3600,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.5966000000000015,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4226,7 +3620,7 @@
               1
             ],
             "CFrame": [
-              924.0000000000007,
+              767.1999999999997,
               7,
               0,
               1,
@@ -4288,7 +3682,7 @@
               3
             ],
             "CFrame": [
-              929.5000000000007,
+              772.6999999999997,
               5,
               0,
               1,
@@ -4303,11 +3697,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.7163000000000004,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4323,7 +3717,7 @@
               3
             ],
             "CFrame": [
-              940.5000000000007,
+              783.6999999999997,
               5,
               0,
               1,
@@ -4338,11 +3732,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.836000000000001,
+              0.38,
+              0.95
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4358,7 +3752,7 @@
               3
             ],
             "CFrame": [
-              951.5000000000007,
+              794.6999999999997,
               5,
               0,
               1,
@@ -4373,11 +3767,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.9442999999999986
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4393,7 +3787,7 @@
               3
             ],
             "CFrame": [
-              962.5000000000007,
+              805.6999999999997,
               5,
               0,
               1,
@@ -4408,11 +3802,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.8245999999999997
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4428,7 +3822,7 @@
               1
             ],
             "CFrame": [
-              968.0000000000007,
+              811.1999999999997,
               7,
               0,
               1,
@@ -4490,7 +3884,7 @@
               3
             ],
             "CFrame": [
-              973.5000000000007,
+              816.6999999999997,
               5,
               0,
               1,
@@ -4505,11 +3899,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.7048999999999991
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4525,7 +3919,7 @@
               3
             ],
             "CFrame": [
-              984.5000000000007,
+              827.6999999999997,
               5,
               0,
               1,
@@ -4540,11 +3934,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.5851999999999986
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4560,7 +3954,7 @@
               3
             ],
             "CFrame": [
-              995.5000000000007,
+              838.6999999999997,
               5,
               0,
               1,
@@ -4575,11 +3969,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.38,
+              0.46549999999999964
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4595,7 +3989,7 @@
               3
             ],
             "CFrame": [
-              1006.5000000000007,
+              849.6999999999997,
               5,
               0,
               1,
@@ -4610,11 +4004,11 @@
             ],
             "Anchored": true,
             "Color": [
-              0.14,
-              0.14,
-              0.16
+              0.95,
+              0.4142000000000008,
+              0.38
             ],
-            "Material": "Asphalt",
+            "Material": "SmoothPlastic",
             "TopSurface": "Smooth",
             "BottomSurface": "Smooth"
           },
@@ -4630,7 +4024,7 @@
               1
             ],
             "CFrame": [
-              1012.0000000000007,
+              855.1999999999997,
               7,
               0,
               1,
@@ -4681,445 +4075,6 @@
               "Children": []
             }
           ]
-        },
-        {
-          "Name": "Platform16",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1017.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform17",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1028.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform18",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1039.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform19",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1050.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "SpinBar5",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              10,
-              1,
-              1
-            ],
-            "CFrame": [
-              1056.0000000000007,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.85,
-              0.15,
-              0.1
-            ],
-            "Material": "Neon",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": [
-            {
-              "Name": "Hit",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/hit.wav",
-                "Volume": 1,
-                "Looped": false,
-                "Playing": false,
-                "RollOffMaxDistance": 30,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            },
-            {
-              "Name": "Whoosh",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/swoosh.wav",
-                "Volume": 0.4,
-                "Looped": true,
-                "Playing": true,
-                "RollOffMaxDistance": 25,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            }
-          ]
-        },
-        {
-          "Name": "Platform20",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1061.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform21",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1072.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform22",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1083.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "Platform23",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1094.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
-        },
-        {
-          "Name": "SpinBar6",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              10,
-              1,
-              1
-            ],
-            "CFrame": [
-              1100.0000000000007,
-              7,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.85,
-              0.15,
-              0.1
-            ],
-            "Material": "Neon",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": [
-            {
-              "Name": "Hit",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/hit.wav",
-                "Volume": 1,
-                "Looped": false,
-                "Playing": false,
-                "RollOffMaxDistance": 30,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            },
-            {
-              "Name": "Whoosh",
-              "ClassName": "Sound",
-              "Properties": {
-                "SoundId": "rbxasset://sounds/swoosh.wav",
-                "Volume": 0.4,
-                "Looped": true,
-                "Playing": true,
-                "RollOffMaxDistance": 25,
-                "RollOffMinDistance": 5
-              },
-              "Children": []
-            }
-          ]
-        },
-        {
-          "Name": "Platform24",
-          "ClassName": "Part",
-          "Properties": {
-            "Size": [
-              5,
-              1,
-              3
-            ],
-            "CFrame": [
-              1105.5000000000007,
-              5,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "Anchored": true,
-            "Color": [
-              0.14,
-              0.14,
-              0.16
-            ],
-            "Material": "Asphalt",
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "Children": []
         },
         {
           "Name": "FinishFloor",
@@ -5131,7 +4086,7 @@
               8
             ],
             "CFrame": [
-              1117.0000000000007,
+              861.1999999999997,
               5,
               0,
               1,
@@ -5165,7 +4120,7 @@
                   2
                 ],
                 "CFrame": [
-                  1114.0000000000007,
+                  858.1999999999997,
                   5.6,
                   -3,
                   1,
@@ -5200,7 +4155,7 @@
                   2
                 ],
                 "CFrame": [
-                  1116.0000000000007,
+                  860.1999999999997,
                   5.6,
                   -3,
                   1,
@@ -5235,7 +4190,7 @@
                   2
                 ],
                 "CFrame": [
-                  1118.0000000000007,
+                  862.1999999999997,
                   5.6,
                   -3,
                   1,
@@ -5270,7 +4225,7 @@
                   2
                 ],
                 "CFrame": [
-                  1120.0000000000007,
+                  864.1999999999997,
                   5.6,
                   -3,
                   1,
@@ -5305,7 +4260,7 @@
                   2
                 ],
                 "CFrame": [
-                  1114.0000000000007,
+                  858.1999999999997,
                   5.6,
                   -1,
                   1,
@@ -5340,7 +4295,7 @@
                   2
                 ],
                 "CFrame": [
-                  1116.0000000000007,
+                  860.1999999999997,
                   5.6,
                   -1,
                   1,
@@ -5375,7 +4330,7 @@
                   2
                 ],
                 "CFrame": [
-                  1118.0000000000007,
+                  862.1999999999997,
                   5.6,
                   -1,
                   1,
@@ -5410,7 +4365,7 @@
                   2
                 ],
                 "CFrame": [
-                  1120.0000000000007,
+                  864.1999999999997,
                   5.6,
                   -1,
                   1,
@@ -5445,7 +4400,7 @@
                   2
                 ],
                 "CFrame": [
-                  1114.0000000000007,
+                  858.1999999999997,
                   5.6,
                   1,
                   1,
@@ -5480,7 +4435,7 @@
                   2
                 ],
                 "CFrame": [
-                  1116.0000000000007,
+                  860.1999999999997,
                   5.6,
                   1,
                   1,
@@ -5515,7 +4470,7 @@
                   2
                 ],
                 "CFrame": [
-                  1118.0000000000007,
+                  862.1999999999997,
                   5.6,
                   1,
                   1,
@@ -5550,7 +4505,7 @@
                   2
                 ],
                 "CFrame": [
-                  1120.0000000000007,
+                  864.1999999999997,
                   5.6,
                   1,
                   1,
@@ -5585,7 +4540,7 @@
                   2
                 ],
                 "CFrame": [
-                  1114.0000000000007,
+                  858.1999999999997,
                   5.6,
                   3,
                   1,
@@ -5620,7 +4575,7 @@
                   2
                 ],
                 "CFrame": [
-                  1116.0000000000007,
+                  860.1999999999997,
                   5.6,
                   3,
                   1,
@@ -5655,7 +4610,7 @@
                   2
                 ],
                 "CFrame": [
-                  1118.0000000000007,
+                  862.1999999999997,
                   5.6,
                   3,
                   1,
@@ -5690,7 +4645,7 @@
                   2
                 ],
                 "CFrame": [
-                  1120.0000000000007,
+                  864.1999999999997,
                   5.6,
                   3,
                   1,
@@ -5727,7 +4682,7 @@
               4
             ],
             "CFrame": [
-              1117.0000000000007,
+              861.1999999999997,
               5,
               0,
               1,
@@ -5832,7 +4787,7 @@
       "Properties": {
         "Attributes": {
           "OriginX": {
-            "Float64": 875.0000000000007
+            "Float64": 718.1999999999997
           },
           "OriginY": {
             "Float64": 5
@@ -5856,7 +4811,7 @@
               132
             ],
             "CFrame": [
-              865.0000000000007,
+              708.1999999999997,
               10,
               0,
               1,
@@ -5947,7 +4902,7 @@
               100
             ],
             "CFrame": [
-              915.0000000000007,
+              758.1999999999997,
               5,
               0,
               1,
